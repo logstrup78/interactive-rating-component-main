@@ -1,0 +1,150 @@
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Overpass", sans-serif;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  background-color: light-dark(#fff, #131518);
+  height: 100vh;
+}
+
+img {
+  width: 100%;
+}
+
+h1 {
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+p {
+  color: #969fad;
+  font-size: 1rem;
+  line-height: 24px;
+  font-style: normal;
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+
+button {
+  display: flex;
+  height: 45px;
+  padding: 6px 136px;
+  background-color: #fc7614;
+  border-radius: 22.5px;
+  justify-content: center;
+  align-self: stretch;
+  align-items: center;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #131518;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-inline: 30px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #232a34 0%, #181e27 100%);
+  height: 412px;
+  width: 416px;
+}
+
+.star {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #262e38;
+  width: 48px;
+  height: 48px;
+  padding: 16px;
+  border-radius: 24px;
+  margin-bottom: 32px;
+}
+
+
+.btn_container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #969fad;
+  width: 51px;
+  height: 51px;
+  padding: 16px, 24px;
+  border-radius: 25.5px;
+  background-color: #262e38;
+  cursor: pointer;
+}
+.ratingselected{
+  background-color: #fc7614;
+}
+.error{
+  color: rgb(246, 52, 52);
+}
+
+.btn:hover {
+  background-color: #fff;
+  translate: 0.3;
+}
+
+.thanks {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-inline: 30px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #232a34 0%, #181e27 100%);
+  height: 412px;
+  width: 416px;
+  text-align: center;
+}
+
+.thanks_img {
+  width: 162px;
+  height: 108px;
+  margin-bottom: 32px;
+}
+
+.selected {
+  width: 193px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 16px;
+  color: #fc7614;
+  background-color: #262e38;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: #3e52a3;
+}
+
+.hidden{
+  display: none;
+}
